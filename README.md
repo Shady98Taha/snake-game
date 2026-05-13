@@ -89,23 +89,6 @@ Snake/
 
 ---
 
-## Upload to GitHub (First Time Setup)
-
-If you haven't pushed this project yet, run these commands from your project folder:
-
-```bash
-cd /media/shady/D/Project/Snake
-
-git init
-git add .
-git commit -m "Initial commit: Snake game in Python"
-git branch -M main
-git remote add origin https://github.com/Shady98Taha/snake-game.git
-git push -u origin main
-```
-
----
-
 ## Author
 
 **Shady98Taha**
